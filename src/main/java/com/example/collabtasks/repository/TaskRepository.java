@@ -1,6 +1,6 @@
-package com.example.collabtasks.collabtasks.repository;
+package com.example.collabtasks.repository;
 
-import com.example.collabtasks.collabtasks.model.Task;
+import com.example.collabtasks.model.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

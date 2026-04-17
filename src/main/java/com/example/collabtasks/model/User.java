@@ -1,4 +1,4 @@
-package com.example.collabtasks.collabtasks.model;
+package com.example.collabtasks.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

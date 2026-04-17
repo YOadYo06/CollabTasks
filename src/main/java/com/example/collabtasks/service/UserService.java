@@ -1,8 +1,8 @@
-package com.example.collabtasks.collabtasks.service;
+package com.example.collabtasks.service;
 
-import com.example.collabtasks.collabtasks.dto.RegisterRequest;
-import com.example.collabtasks.collabtasks.model.User;
-import com.example.collabtasks.collabtasks.repository.UserRepository;
+import com.example.collabtasks.dto.RegisterRequest;
+import com.example.collabtasks.model.User;
+import com.example.collabtasks.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

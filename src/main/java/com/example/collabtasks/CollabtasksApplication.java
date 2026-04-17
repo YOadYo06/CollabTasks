@@ -1,4 +1,4 @@
-package com.example.collabtasks.collabtasks;
+package com.example.collabtasks;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

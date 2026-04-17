@@ -1,4 +1,4 @@
-package com.example.collabtasks.collabtasks.dto;
+package com.example.collabtasks.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -7,7 +7,8 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class LoginRequest {
+public class RegisterRequest {
+    private String name;
     private String email;
     private String password;
 }

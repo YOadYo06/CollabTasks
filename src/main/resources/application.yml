@@ -10,6 +10,7 @@ spring:
   h2:
     console:
       enabled: true
+      path: /h2-console
 
 jwt:
   secret: diC6cQcXcG29ABJoqsIt8BivDhTzPsP8f9Uo+A2jA5o=
