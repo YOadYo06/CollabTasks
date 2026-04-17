@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: collabtasks
+  datasource:
+    url: jdbc:h2:mem:taskdb
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  h2:
+    console:
+      enabled: true
+
+jwt:
+  secret: diC6cQcXcG29ABJoqsIt8BivDhTzPsP8f9Uo+A2jA5o=
+  expiration: 86400000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
