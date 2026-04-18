@@ -4,12 +4,15 @@ import com.example.collabtasks.dto.RegisterRequest;
 import com.example.collabtasks.model.User;
 import com.example.collabtasks.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
 @Service
 public class UserService {
     @Autowired
     UserRepository userRepository;
+    @Autowired
+    PasswordEncoder passwordEncoder;
 
     public User register(RegisterRequest req){
 
@@ -20,7 +23,7 @@ public class UserService {
         User user = new User();
         user.setName(req.getName());
         user.setEmail(req.getEmail());
-        user.setPassword(req.getPassword());
+        user.setPassword(passwordEncoder.encode(req.getPassword()));
 
         return userRepository.save(user);
 
